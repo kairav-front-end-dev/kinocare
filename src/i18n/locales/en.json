@@ -1,0 +1,221 @@
+{
+  "common": {
+    "bookNow": "Book Now",
+    "callNow": "Call Now",
+    "contact": "Contact",
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "faq": "FAQ",
+    "skipToContent": "Skip to content"
+  },
+  "header": {
+    "about": "About",
+    "services": "Services",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "bookAppointment": "Book Appointment"
+  },
+  "hero": {
+    "title": "Your Journey to",
+    "titleHighlight": "Recovery",
+    "titleSuffix": "Starts Here",
+    "description": "Expert physiotherapy care with personalized treatment plans. We help you move better, feel better, and live better.",
+    "bookAssessment": "Book an Assessment",
+    "callNow": "Call Now",
+    "happyPatients": "Happy Patients",
+    "yearsExperience": "Years Experience",
+    "successRate": "Success Rate",
+    "sameDayAppointments": "Same-Day Appointments",
+    "sameDayDescription": "Get the care you need, when you need it"
+  },
+  "services": {
+    "title": "Our",
+    "titleHighlight": "Services",
+    "description": "Comprehensive physiotherapy solutions tailored to your unique needs. From assessment to recovery, we're with you every step of the way.",
+    "bookNow": "Book Now →",
+    "assessment": {
+      "title": "Physiotherapy Assessment",
+      "description": "Comprehensive evaluation to understand your condition and create a personalized treatment plan."
+    },
+    "sports": {
+      "title": "Sports Injury Rehab",
+      "description": "Specialized recovery programs designed to get athletes back to peak performance safely."
+    },
+    "manual": {
+      "title": "Manual Therapy",
+      "description": "Hands-on techniques to reduce pain, improve mobility, and restore function."
+    },
+    "dryNeedling": {
+      "title": "Dry Needling / IMS",
+      "description": "Advanced technique for pain relief and muscle tension release using thin needles."
+    },
+    "exercise": {
+      "title": "Exercise Therapy",
+      "description": "Customized rehabilitation programs to strengthen, stabilize, and prevent future injuries."
+    },
+    "pediatric": {
+      "title": "Pediatric Physiotherapy",
+      "description": "Specialized care for children's developmental and injury-related needs."
+    },
+    "geriatric": {
+      "title": "Geriatric Care",
+      "description": "Compassionate support for older adults to maintain independence and mobility."
+    },
+    "womens": {
+      "title": "Women's Health",
+      "description": "Specialized physiotherapy for pre/postnatal care and pelvic health."
+    }
+  },
+  "testimonials": {
+    "title": "What Our",
+    "titleHighlight": "Patients Say",
+    "description": "Real stories from real people who've experienced transformative care at Kinocare.",
+    "testimonial1": {
+      "name": "Sarah Johnson",
+      "role": "Marathon Runner",
+      "content": "After my knee injury, I thought my running days were over. The team at Kinocare not only got me back on track but helped me achieve a personal best. Their expertise and personalized care are unmatched."
+    },
+    "testimonial2": {
+      "name": "Michael Chen",
+      "role": "Office Worker",
+      "content": "Years of desk work left me with chronic back pain. The manual therapy and exercise program completely changed my life. I'm now pain-free and more active than ever."
+    },
+    "testimonial3": {
+      "name": "Emily Rodriguez",
+      "role": "New Mother",
+      "content": "The women's health physiotherapy program was incredible during my postpartum recovery. The therapists were knowledgeable, compassionate, and truly understood my needs."
+    },
+    "testimonial4": {
+      "name": "James Williams",
+      "role": "Senior Athlete",
+      "content": "At 68, I thought slowing down was inevitable. The geriatric care program helped me maintain my active lifestyle. I'm golfing better than I did 10 years ago!"
+    }
+  },
+  "contactSection": {
+    "title": "Get in",
+    "titleHighlight": "Touch",
+    "description": "Have questions or ready to book your assessment? We're here to help you on your journey to better health.",
+    "visitUs": "Visit Us",
+    "callUs": "Call Us",
+    "emailUs": "Email Us",
+    "hours": "Hours",
+    "getDirections": "Get Directions →",
+    "contactUs": "Contact Us",
+    "clickToViewMap": "Click to view on Google Maps",
+    "mondayFriday": "Monday - Friday: 8:00 AM - 7:00 PM",
+    "saturday": "Saturday: 9:00 AM - 5:00 PM",
+    "sunday": "Sunday: Closed"
+  },
+  "booking": {
+    "title": "Book Your",
+    "titleHighlight": "Appointment",
+    "description": "Take the first step towards recovery. Fill out the form below and we'll get back to you within 24 hours.",
+    "personalInfo": "Personal Information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "appointmentDetails": "Appointment Details",
+    "serviceType": "Service Type",
+    "selectService": "Select a service",
+    "preferredDate": "Preferred Date",
+    "pickDate": "Pick a date",
+    "preferredTime": "Preferred Time",
+    "selectTime": "Select time",
+    "additionalNotes": "Additional Notes (Optional)",
+    "notesPlaceholder": "Please describe your condition, symptoms, or any specific concerns...",
+    "requestAppointment": "Request Appointment",
+    "submitting": "Submitting...",
+    "successTitle": "Appointment Booked Successfully!",
+    "successDescription": "Your appointment request has been received. We'll contact you within 24 hours to confirm.",
+    "appointmentDetailsTitle": "Appointment Details",
+    "name": "Name",
+    "date": "Date",
+    "time": "Time",
+    "serviceTypeLabel": "Service Type",
+    "additionalNotesLabel": "Additional Notes",
+    "bookAnother": "Book Another Appointment",
+    "returnHome": "Return to Home",
+    "terms": "By submitting this form, you agree to our Privacy Policy and Terms of Service. We'll contact you within 24 hours to confirm your appointment.",
+    "serviceTypes": {
+      "assessment": "Initial Assessment",
+      "sports": "Sports Injury Rehab",
+      "manual": "Manual Therapy",
+      "dryNeedling": "Dry Needling / IMS",
+      "exercise": "Exercise Therapy",
+      "pediatric": "Pediatric Physiotherapy",
+      "geriatric": "Geriatric Care",
+      "womens": "Women's Health"
+    },
+    "times": {
+      "8": "8:00 AM",
+      "9": "9:00 AM",
+      "10": "10:00 AM",
+      "11": "11:00 AM",
+      "12": "12:00 PM",
+      "13": "1:00 PM",
+      "14": "2:00 PM",
+      "15": "3:00 PM",
+      "16": "4:00 PM",
+      "17": "5:00 PM",
+      "18": "6:00 PM"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "titleHighlight": "Us",
+    "description": "We're here to help. Reach out with any questions or to schedule your appointment.",
+    "sendMessage": "Send Us a Message",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "subject": "Subject",
+    "message": "Message",
+    "sendMessageButton": "Send Message",
+    "sending": "Sending...",
+    "getInTouch": "Get in Touch",
+    "visitUs": "Visit Us",
+    "callUs": "Call Us",
+    "emailUs": "Email Us",
+    "hours": "Hours",
+    "getDirections": "Get Directions →",
+    "messageSent": "Message Sent!",
+    "messageSentDescription": "We'll get back to you within 24 hours.",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "your@email.com",
+    "subjectPlaceholder": "How can we help?",
+    "messagePlaceholder": "Tell us more about your inquiry...",
+    "mondayFriday": "Mon-Fri: 8:00 AM - 7:00 PM",
+    "saturday": "Sat: 9:00 AM - 5:00 PM",
+    "sunday": "Sun: Closed"
+  },
+  "footer": {
+    "companyName": "Kinocare Physiotherapy",
+    "description": "Expert physiotherapy care with personalized treatment plans. Your journey to recovery starts here.",
+    "quickLinks": "Quick Links",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "faq": "FAQ",
+    "contactUs": "Contact Us",
+    "visitUs": "Visit Us",
+    "callUs": "Call Us",
+    "emailUs": "Email Us",
+    "hours": "Hours",
+    "mondayFriday": "Mon-Fri: 8am-7pm",
+    "saturday": "Sat: 9am-5pm",
+    "sunday": "Sun: Closed",
+    "rightsReserved": "All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "accessibility": "Accessibility"
+  },
+  "about": {
+    "ourStory": "Our Story",
+    "ourstory": "Our Story",
+    "team": "Our Team",
+    "clinicTour": "Clinic Tour",
+    "clinictour": "Clinic Tour"
+  }
+}
+
